@@ -1,0 +1,15 @@
+{
+  "name": "Photo ID Maker",
+  "short_name": "ID Maker",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "A simple tool to generate ID photos with custom sizes and white background.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ]
+}

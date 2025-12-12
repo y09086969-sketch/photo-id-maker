@@ -1,0 +1,25 @@
+:root{--blue:#4fa3ff;--bg:#f6fbff;--card:#ffffff;--muted:#6b7c8a}
+*{box-sizing:border-box} body{font-family:Tahoma,Arial,sans-serif;background:var(--bg);margin:0;padding:12px;color:#04364a}
+.app{max-width:420px;margin:0 auto;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(10,40,80,0.06);background:linear-gradient(180deg,#fff,#f7fcff)}
+.app-header{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:var(--blue);color:#fff}
+.app-header h1{font-size:18px;margin:0}
+.icon-btn{background:rgba(255,255,255,0.12);border:0;padding:8px;border-radius:8px;color:#fff;font-weight:700}
+.upload-area{padding:14px;text-align:center}
+.upload-box{display:block;border:2px dashed rgba(10,40,80,0.06);padding:18px;border-radius:10px;cursor:pointer;background:#fbfeff}
+.input-hidden{display:none}
+.big-btn{background:var(--blue);color:#fff;padding:10px 18px;border-radius:8px;display:inline-block;margin-bottom:8px}
+.hint{font-size:12px;color:var(--muted)}
+.preview-frame{margin:14px;padding:10px;background:#eef6ff;border-radius:10px;display:flex;align-items:center;justify-content:center;min-height:260px;overflow:hidden}
+.preview-frame img{max-width:96%;max-height:96%;border-radius:8px}
+.tools-row{display:flex;gap:8px;padding:10px;flex-wrap:wrap;justify-content:center}
+.tool{background:linear-gradient(180deg,rgba(79,163,255,0.12),rgba(79,163,255,0.04));border:0;padding:10px;border-radius:8px;color:var(--blue);min-width:90px}
+.presets{display:flex;gap:10px;overflow:auto;padding:12px}
+.preset{background:var(--card);border-radius:10px;padding:10px 14px;border:1px solid rgba(10,40,80,0.04);cursor:pointer;white-space:nowrap}
+.preset.active{outline:3px solid rgba(79,163,255,0.16);transform:translateY(-4px)}
+.actions{display:flex;gap:10px;padding:12px;justify-content:space-between}
+.btn{flex:1;padding:12px;border-radius:10px;border:0;font-weight:700}
+.btn.primary{background:var(--blue);color:#fff;box-shadow:0 6px 18px rgba(79,163,255,0.12)}
+.btn.ghost{background:transparent;border:1px solid rgba(10,40,80,0.04);color:var(--blue)}
+.nav{display:flex;justify-content:space-around;padding:12px;border-top:1px solid rgba(10,40,80,0.03);background:transparent}
+.item{font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center}
+@media (min-width:760px){body{padding:40px} .app{transform:scale(1.02)}}
